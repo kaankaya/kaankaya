@@ -69,10 +69,8 @@ Here are some ideas to get you started:
 - [**Project Name**](https://github.com/kaankaya/project-link) - Brief description of the project.
 - [**Another Project**](https://github.com/kaankaya/project-link) - Brief description of the project.
 -->
-## 📫 How to Reach Me
 
-- [LinkedIn](https://www.linkedin.com/in/osman-kaan-kaya/) 
-- [YouTube - HexaTR](https://www.youtube.com/@hexatr)
+
 
 
 
